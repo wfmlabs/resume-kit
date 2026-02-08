@@ -1,0 +1,13 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/narrative"
+  },
+  "data": {
+    "professional_narrative": "My career follows a single thread: closing the gap between how organizations manage workforce and how they could. At Comcast, managing 85+ centers and 28,000+ agents, I saw the gap at enterprise scale — billions of interactions processed through systems designed for a simpler era. At MetLife, I built the technology infrastructure to close it, delivering 300% ROI on workforce technology investments. At Intradiem, I shaped product strategy to close it for an entire industry. Now, through WFM Labs and my consultancy Kyōdō Solutions, I'm building the frameworks and AI infrastructure that make adaptive workforce management accessible. Each chapter expanded the scope while maintaining quantifiable impact.",
+    "philosophy": "The best workforce systems don't force a choice between cost, quality, and employee experience — they treat all three as simultaneous optimization targets."
+  }
+}

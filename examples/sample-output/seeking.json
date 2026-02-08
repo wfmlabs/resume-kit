@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/seeking"
+  },
+  "data": {
+    "target_roles": [
+      "VP, Workforce Transformation",
+      "SVP, Operations",
+      "Chief Transformation Officer",
+      "Head of Workforce Management"
+    ],
+    "reporting_relationship": "Reports to COO, CHRO, or CEO in organizations with active transformation mandates",
+    "organization_types": [
+      {
+        "type": "Fortune 500 with transformation mandate",
+        "what_i_bring": "Proven ability to drive $50M+ in savings at enterprise scale with 85+ center experience"
+      },
+      {
+        "type": "Growth-stage technology company",
+        "what_i_bring": "Bridge between product strategy and operational reality, with vendor-side and enterprise-side experience"
+      },
+      {
+        "type": "Consulting / Advisory",
+        "what_i_bring": "Deep domain expertise, published methodology, and established professional network"
+      }
+    ],
+    "industry": "Financial Services, Insurance, Technology, Healthcare — any industry with large-scale workforce operations ready to modernize"
+  }
+}

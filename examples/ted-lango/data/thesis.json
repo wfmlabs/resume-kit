@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/thesis"
+  },
+  "data": {
+    "core_thesis": "Organizations don't have to choose between cost efficiency, customer experience, and employee satisfaction — they can optimize for all three simultaneously through adaptive systems.",
+    "the_moment": "Building a real-time staffing algorithm that simultaneously improved service levels and reduced costs — proving the efficiency-quality tradeoff is a systems design failure, not an operational law.",
+    "implications": [
+      "Erlang-based forecasting is a 50-year-old solution being applied to a fundamentally different problem",
+      "The WFM vendor ecosystem optimizes for feature count, not operational outcomes",
+      "AI augmentation of workforce decisions will eliminate the need for most manual scheduling within 5 years",
+      "Operations leaders who can't build technology will be replaced by technology leaders who understand operations"
+    ]
+  }
+}

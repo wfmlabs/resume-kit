@@ -1,0 +1,50 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/track-record"
+  },
+  "data": {
+    "headline_stats": [
+      {
+        "stat": "$50M+",
+        "context": "Total documented cost savings at Comcast through workforce optimization"
+      },
+      {
+        "stat": "300%",
+        "context": "ROI on workforce technology investments at MetLife"
+      },
+      {
+        "stat": "85+",
+        "context": "Contact centers managed simultaneously"
+      },
+      {
+        "stat": "28,000+",
+        "context": "Agents under management across enterprise operations"
+      },
+      {
+        "stat": "400M+",
+        "context": "Customer interactions processed annually"
+      }
+    ],
+    "financial_impact": [
+      {
+        "accomplishment": "Reduced operational costs through workforce optimization across 85+ centers",
+        "company": "Comcast",
+        "value": "$50M+ captured savings"
+      },
+      {
+        "accomplishment": "Delivered ROI on workforce technology investments and platform modernization",
+        "company": "MetLife",
+        "value": "300% ROI"
+      },
+      {
+        "accomplishment": "Shaped product strategy for real-time workforce automation platform",
+        "company": "Intradiem",
+        "value": "Influenced $30M ARR product direction"
+      }
+    ]
+  }
+}

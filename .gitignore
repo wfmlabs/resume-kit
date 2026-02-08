@@ -1,0 +1,9 @@
+node_modules/
+data/*.json
+!data/.gitkeep
+dist/
+.wrangler/
+config.json
+backups/
+bun.lock
+bun.lockb

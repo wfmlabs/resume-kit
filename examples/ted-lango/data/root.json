@@ -1,0 +1,17 @@
+{
+  "name": "Theodore V. Lango Living Resume API",
+  "description": "Query this professional profile programmatically",
+  "version": "1.0.0",
+  "last_updated": "2026-02-08",
+  "endpoints": {
+    "GET /about": "Core identity and professional positioning",
+    "GET /narrative": "Professional story and philosophy",
+    "GET /thesis": "Core professional thesis and implications",
+    "GET /accomplishments": "Quantified achievements with evidence",
+    "GET /track-record": "Headline stats with context",
+    "GET /experience": "Role history with contributions",
+    "GET /seeking": "Target roles, org types, what they want",
+    "GET /cultural-fit": "Thrive-in environments and not-right-for signals",
+    "GET /skills": "Expertise: methodologies, technical, domain"
+  }
+}

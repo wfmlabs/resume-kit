@@ -1,0 +1,48 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/skills"
+  },
+  "data": {
+    "what_i_offer": [
+      {
+        "title": "Workforce Transformation",
+        "description": "Modernize legacy WFM systems from reactive scheduling to AI-driven adaptive operations, with $50M+ in documented savings"
+      },
+      {
+        "title": "Operational Strategy",
+        "description": "Bridge the gap between C-suite strategy and frontline execution across 85+ contact centers and 28,000+ agents"
+      },
+      {
+        "title": "Thought Leadership",
+        "description": "Author of \"Adaptive,\" founder of WFM Labs (1,000+ members), and patent holder for real-time staffing algorithms"
+      }
+    ],
+    "expertise": {
+      "methodologies": [
+        "Multi-objective workforce optimization (cost + quality + experience simultaneously)",
+        "Real-time adaptive scheduling and staffing",
+        "Erlang-based and ML-powered demand forecasting",
+        "Six Sigma and continuous improvement frameworks",
+        "AI-augmented decision systems design"
+      ],
+      "technical": [
+        "Personal AI Infrastructure (Claude Code, Cloudflare Workers, automation tooling)",
+        "WFM platforms (Verint, NICE, Genesys, Intradiem)",
+        "Real-time adherence and scheduling optimization",
+        "Data pipeline design and operational analytics",
+        "API and integration architecture"
+      ],
+      "domain": [
+        "Enterprise contact center operations (85+ centers, 28K+ agents)",
+        "Workforce management strategy and technology",
+        "P&L ownership ($20M+ budgets)",
+        "Vendor evaluation, selection, and management",
+        "Industry thought leadership and community building"
+      ]
+    }
+  }
+}

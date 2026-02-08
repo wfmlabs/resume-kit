@@ -1,0 +1,63 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/experience"
+  },
+  "data": {
+    "experience": [
+      {
+        "title": "Founder & Principal Consultant",
+        "company": "Kyōdō Solutions / WFM Labs",
+        "dates": "2023 - Present",
+        "location": "Miami, FL",
+        "description": "Building AI-augmented consulting practice and professional community for workforce management innovation.",
+        "contributions": [
+          "Founded WFM Labs community growing to 1,000+ WFM professionals",
+          "Published \"Adaptive\" — book on building workforce systems for uncertainty",
+          "Building Personal AI Infrastructure with Claude Code, Cloudflare Workers, and automation tooling",
+          "Launched Contact Center Compass newsletter reaching WFM leaders weekly"
+        ]
+      },
+      {
+        "title": "SVP, Strategy & Innovation",
+        "company": "Intradiem",
+        "dates": "2021 - 2023",
+        "location": "Atlanta, GA (Remote)",
+        "description": "Shaped product strategy and market positioning for real-time workforce automation platform serving enterprise contact centers.",
+        "contributions": [
+          "Defined product roadmap for real-time automation platform ($30M ARR)",
+          "Led strategic partnerships with major WFM vendors",
+          "Established thought leadership program increasing inbound pipeline 40%"
+        ]
+      },
+      {
+        "title": "VP, Global Workforce Solutions",
+        "company": "MetLife",
+        "dates": "2018 - 2021",
+        "location": "New York, NY",
+        "description": "Led global workforce technology modernization across MetLife's contact center operations.",
+        "contributions": [
+          "Delivered 300% ROI on workforce technology investments",
+          "Modernized WFM technology stack across global operations",
+          "Built data-driven workforce planning capability replacing manual processes"
+        ]
+      },
+      {
+        "title": "VP, National Operations",
+        "company": "Comcast",
+        "dates": "2012 - 2018",
+        "location": "Philadelphia, PA",
+        "description": "Led workforce operations across 85+ contact centers with 28,000+ agents handling 400M+ annual customer interactions.",
+        "contributions": [
+          "Captured $50M+ in operational savings through workforce optimization",
+          "Managed 85+ contact centers with 28,000+ agents",
+          "Achieved JD Power Best-in-Class recognition for workforce operations",
+          "Developed and patented real-time staffing algorithm"
+        ]
+      }
+    ]
+  }
+}

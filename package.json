@@ -1,0 +1,14 @@
+{
+  "name": "living-resume-api",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "parse": "bun run src/deploy.ts parse",
+    "deploy": "bun run src/deploy.ts deploy",
+    "verify": "bun run src/deploy.ts verify",
+    "dev": "npx wrangler dev"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

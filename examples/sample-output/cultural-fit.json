@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/cultural-fit"
+  },
+  "data": {
+    "thrive_in": [
+      "Organizations that view workforce management as strategic operations, not tactical cost center",
+      "Cultures that value building new capabilities over optimizing existing processes",
+      "Environments where data-driven decision-making is expected, not aspirational",
+      "Leadership teams that want to invest in AI augmentation, not just AI conversation",
+      "Companies willing to challenge vendor orthodoxy and build custom when it matters"
+    ],
+    "not_right_for": [
+      "Organizations that view WFM as purely a scheduling function",
+      "Companies satisfied with incremental optimization of legacy systems",
+      "Cultures where operational decisions are made by committee or politics rather than data",
+      "Environments resistant to change or protective of existing vendor relationships",
+      "Roles that are purely advisory without organizational authority to execute"
+    ]
+  }
+}

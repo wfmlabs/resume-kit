@@ -1,0 +1,31 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/about"
+  },
+  "data": {
+    "name": "Theodore V. Lango",
+    "preferred_name": "Ted Lango",
+    "title": "Workforce Transformation Strategist",
+    "location": "Miami, FL",
+    "core_thesis": "Organizations don't have to choose between cost efficiency, customer experience, and employee satisfaction — they can optimize for all three simultaneously through adaptive systems.",
+    "the_moment": "When I built a real-time staffing algorithm that simultaneously improved service levels and reduced costs — proving that the \"tradeoff\" between quality and efficiency was a false choice created by rigid systems, not a law of operations.",
+    "what_i_offer": [
+      {
+        "title": "Workforce Transformation",
+        "description": "Modernize legacy WFM systems from reactive scheduling to AI-driven adaptive operations, with $50M+ in documented savings"
+      },
+      {
+        "title": "Operational Strategy",
+        "description": "Bridge the gap between C-suite strategy and frontline execution across 85+ contact centers and 28,000+ agents"
+      },
+      {
+        "title": "Thought Leadership",
+        "description": "Author of \"Adaptive,\" founder of WFM Labs (1,000+ members), and patent holder for real-time staffing algorithms"
+      }
+    ]
+  }
+}

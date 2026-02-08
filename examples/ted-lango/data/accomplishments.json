@@ -1,0 +1,39 @@
+{
+  "meta": {
+    "api_version": "1.0.0",
+    "last_updated": "2026-02-08",
+    "source": "Living Resume API",
+    "note": "Machine-readable professional profile",
+    "endpoint": "/accomplishments"
+  },
+  "data": {
+    "financial_impact": [
+      {
+        "accomplishment": "Reduced operational costs through workforce optimization across 85+ centers",
+        "company": "Comcast",
+        "value": "$50M+ captured savings"
+      },
+      {
+        "accomplishment": "Delivered ROI on workforce technology investments and platform modernization",
+        "company": "MetLife",
+        "value": "300% ROI"
+      },
+      {
+        "accomplishment": "Shaped product strategy for real-time workforce automation platform",
+        "company": "Intradiem",
+        "value": "Influenced $30M ARR product direction"
+      }
+    ],
+    "operational_scale": [
+      "Managed 85+ contact centers with 28,000+ agents processing 400M+ customer interactions annually",
+      "Led workforce technology modernization across multiple Fortune 500 organizations",
+      "Built and scaled WFM Labs professional community to 1,000+ members"
+    ],
+    "recognition_innovation": [
+      "Patent holder: Real-time staffing algorithm for contact center optimization",
+      "Author: \"Adaptive: Building Workforce Systems for an (Unpredictable) Future\"",
+      "Founded WFM Labs professional community (1,000+ members)",
+      "JD Power Best-in-Class recognition for workforce operations"
+    ]
+  }
+}
